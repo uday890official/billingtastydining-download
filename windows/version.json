@@ -1,13 +1,13 @@
 {
-    "url":  "https://github.com/uday890official/billingtastydining-download/releases/download/v1.0.2/pos-billing-saas-setup.exe",
-    "fileSizeBytes":  15404802,
-    "releaseNotes":  "Tasty Dining POS \u0026 Billing SaaS Windows Release v1.0.2",
+    "url":  "https://github.com/uday890official/billingtastydining-download/releases/download/v1.0.3/pos-billing-saas-setup.exe",
+    "fileSizeBytes":  15415014,
+    "releaseNotes":  "Tasty Dining POS \u0026 Billing SaaS Windows Release v1.0.3",
     "platform":  "windows",
-    "version":  "1.0.2",
-    "latestVersion":  "1.0.2",
+    "version":  "1.0.3",
+    "latestVersion":  "1.0.3",
     "mandatory":  false,
-    "publishedAt":  "2026-12-08T16:01:34Z",
-    "sha256":  "fefd4d1acf26ffc0a86acce58037094c5a8bf171749a2ab9b5368e7e70063728",
-    "windowsUrl":  "https://github.com/uday890official/billingtastydining-download/releases/download/v1.0.2/pos-billing-saas-setup.exe",
+    "publishedAt":  "2026-12-09T17:13:10Z",
+    "sha256":  "5801670bf4a51061da9756f9865b2211105802077c43bf8f5828e1971e07e941",
+    "windowsUrl":  "https://github.com/uday890official/billingtastydining-download/releases/download/v1.0.3/pos-billing-saas-setup.exe",
     "minimumVersion":  "1.0.0"
 }
